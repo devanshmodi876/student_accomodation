@@ -1,0 +1,141 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid #333;
+  background-color: #1e1f21;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-title {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: #f1f1f1;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  color: #888;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.icon:hover {
+  color: #00bcd4;
+}
+
+.search-input {
+  background-color: #3e3e42;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  color: #f1f1f1;
+  font-size: 1em;
+  width: 200px;
+  transition: background-color 0.2s, width 0.3s;
+}
+
+.search-input:focus {
+  background-color: #555;
+  width: 300px;
+  outline: none;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-label {
+  color: #aaa;
+  font-size: 0.9em;
+}
+
+.sort-button {
+  background-color: #3e3e42;
+  color: #f1f1f1;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sort-button:hover {
+  background-color: #555;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #b0b0c0;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.3s;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.back-button:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.filter-icon {
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.filter-icon:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  
+  .header-left {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  
+  .header-icons {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .search-input {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-title {
+    font-size: 1.2em;
+  }
+  
+  .header {
+    padding: 10px 15px;
+  }
+}
